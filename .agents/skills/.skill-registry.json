@@ -1,0 +1,35 @@
+{
+	"version": 1,
+	"skills": {
+		"frontend-design": {
+			"name": "frontend-design",
+			"source": "anthropics/skills/frontend-design",
+			"installedAt": 1765921794251
+		},
+		"skill-creator": {
+			"name": "skill-creator",
+			"source": "anthropics/skills/skill-creator",
+			"installedAt": 1765922014256
+		},
+		"test-driven-development": {
+			"name": "test-driven-development",
+			"source": "obra/superpowers/skills/test-driven-development",
+			"installedAt": 1765922014256
+		},
+		"compound-planning": {
+			"name": "compound-planning",
+			"source": "local",
+			"installedAt": 1766000000000
+		},
+		"compound-review": {
+			"name": "compound-review",
+			"source": "local",
+			"installedAt": 1766000000000
+		},
+		"beginner-guide": {
+			"name": "beginner-guide",
+			"source": "local",
+			"installedAt": 1766000000000
+		}
+	}
+}
